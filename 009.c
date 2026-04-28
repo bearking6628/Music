@@ -1,7 +1,7 @@
 #include <windows.h>
 #include <stdio.h>
 #include <commctrl.h>
-
+//123test
 #pragma comment(lib, "comctl32.lib")
 
 #define ID_BTN_RUN      1
